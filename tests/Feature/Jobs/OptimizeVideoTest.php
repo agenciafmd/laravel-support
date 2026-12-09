@@ -28,7 +28,7 @@ function storeVideo(string $path, int $width, int $height): void
 }
 
 /**
- * Lê o stream de vídeo com o ffprobe direto, já que o FFProbe do php-ffmpeg guarda cache por caminho.
+ * Lê o stream de vídeo com o ffprobe direto, sem passar pelo pacote, para conferir o arquivo final.
  *
  * @return array{codec_name: string, width: int, height: int}
  */

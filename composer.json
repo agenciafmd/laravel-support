@@ -15,7 +15,7 @@
         "php": "^8.4",
         "laravel/framework": "^13.0",
         "geekcom/validator-docs": "^3.12",
-        "pbmedia/laravel-ffmpeg": "^8.10",
+        "pbmedia/laravel-ffmpeg": "^9.1",
         "spatie/image-optimizer": "^1.8",
         "ext-bcmath": "*"
     },
