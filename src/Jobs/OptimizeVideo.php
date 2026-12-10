@@ -75,9 +75,7 @@ final class OptimizeVideo implements ShouldQueue
                 $disk->writeStream($this->path, $stream, ['visibility' => $disk->getVisibility($this->path)]);
             }
         } catch (MediaException $mediaException) {
-            if (! in_array($mediaException->category, ['launch', 'version'], true)) {
-                throw $mediaException;
-            }
+            throw_unless(in_array($mediaException->category, ['launch', 'version'], true), $mediaException);
 
             logger()->warning('Video not optimized: ffmpeg/ffprobe not found on the server or older than 9.0.', [
                 'disk' => $this->disk,
